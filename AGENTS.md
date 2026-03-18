@@ -1,0 +1,1 @@
+project standars are defined in `./PROJECT_STANDARDS.md` file. Please refer to that file for more information on project standards and guidelines.
