@@ -1,0 +1,42 @@
+@use './_variables' as *;
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+body {
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+.container {
+  width: 100%;
+  padding: 0 15px;
+
+  @media (width >= $breakpoint-laptop) {
+    max-width: 1160px;
+    margin: 0 auto;
+  }
+}
+
+.heroContainer {
+  width: 100%;
+
+  @media (width >= $breakpoint-huge) {
+    max-width: 1536px;
+    margin: 0 auto;
+  }
+}

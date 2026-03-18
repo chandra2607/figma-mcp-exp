@@ -1,0 +1,45 @@
+@use '@/_styles/variables' as *;
+
+.footer {
+  background-color: #111;
+  padding: 40px 0;
+
+  @media (width >= $breakpoint-laptop) {
+    padding: 60px 0;
+  }
+}
+
+.inner {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  @media (width >= $breakpoint-laptop) {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+.copy {
+  font-family: var(--font-poppins), sans-serif;
+  font-size: 14px;
+  color: #999;
+}
+
+.nav {
+  display: flex;
+  gap: 24px;
+}
+
+.link {
+  font-family: var(--font-poppins), sans-serif;
+  font-size: 14px;
+  color: #ccc;
+  text-decoration: none;
+  transition: color 0.2s ease;
+
+  &:hover {
+    color: #fff;
+  }
+}

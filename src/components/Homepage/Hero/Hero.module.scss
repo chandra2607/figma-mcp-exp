@@ -1,0 +1,55 @@
+@use '@/_styles/variables' as *;
+
+.hero {
+  background-color: #f5f5ff;
+  padding: 60px 0;
+
+  @media (width >= $breakpoint-laptop) {
+    padding: 100px 0;
+  }
+}
+
+.inner {
+  padding: 0 15px;
+}
+
+.heading {
+  font-family: var(--font-poppins), sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  color: #111;
+  line-height: 1.2;
+  margin-bottom: 16px;
+
+  @media (width >= $breakpoint-laptop) {
+    font-size: 56px;
+    margin-bottom: 24px;
+  }
+}
+
+.subheading {
+  font-family: var(--font-poppins), sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  color: #555;
+  line-height: 1.6;
+  max-width: 600px;
+  margin-bottom: 32px;
+
+  @media (width >= $breakpoint-laptop) {
+    font-size: 20px;
+    margin-bottom: 40px;
+  }
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: fit-content;
+
+  @media (width >= $breakpoint-laptop) {
+    flex-direction: row;
+    gap: 16px;
+  }
+}
