@@ -1,0 +1,66 @@
+@use '@/_styles/variables' as *;
+
+.section {
+  background-color: #fff;
+  padding: 0 0 64px;
+
+  @media (width >= $breakpoint-laptop) {
+    padding-bottom: 96px;
+  }
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+
+  @media (width >= $breakpoint-laptop) {
+    gap: 32px;
+  }
+}
+
+.heading {
+  color: #101828;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 30px;
+
+  @media (width >= $breakpoint-laptop) {
+    font-size: 24px;
+    line-height: 32px;
+  }
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+
+  @media (width >= $breakpoint-laptop) {
+    flex-direction: row;
+    gap: 32px;
+  }
+}
+
+.featuredColumn,
+.secondaryColumn {
+  width: 100%;
+}
+
+.secondaryColumn {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+
+  @media (width >= $breakpoint-laptop) {
+    gap: 32px;
+  }
+}
+
+@media (width >= $breakpoint-laptop) {
+  .featuredColumn,
+  .secondaryColumn {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+}

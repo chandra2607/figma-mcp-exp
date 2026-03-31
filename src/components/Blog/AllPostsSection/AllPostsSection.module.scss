@@ -1,0 +1,149 @@
+@use '@/_styles/variables' as *;
+
+.section {
+  background-color: #fff;
+  padding: 0 0 64px;
+
+  @media (width >= $breakpoint-laptop) {
+    padding-bottom: 96px;
+  }
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+
+  @media (width >= $breakpoint-laptop) {
+    gap: 64px;
+  }
+}
+
+.heading {
+  color: #101828;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 30px;
+
+  @media (width >= $breakpoint-laptop) {
+    font-size: 24px;
+    line-height: 32px;
+  }
+}
+
+.grid {
+  display: grid;
+  gap: 48px;
+  grid-template-columns: 1fr;
+
+  @media (width >= $breakpoint-laptop) {
+    gap: 48px 32px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.cardItem:nth-child(n + 4) {
+  display: none;
+
+  @media (width >= $breakpoint-laptop) {
+    display: block;
+  }
+}
+
+.pagination {
+  border-top: 1px solid #eaecf0;
+  padding-top: 12px;
+
+  @media (width >= $breakpoint-laptop) {
+    padding-top: 20px;
+  }
+}
+
+.paginationMobile {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+
+  @media (width >= $breakpoint-laptop) {
+    display: none;
+  }
+}
+
+.paginationDesktop {
+  display: none;
+
+  @media (width >= $breakpoint-laptop) {
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+  }
+}
+
+.iconButton,
+.textButton,
+.pageNumber {
+  color: #667085;
+  text-decoration: none;
+}
+
+.iconButton {
+  align-items: center;
+  border-radius: 8px;
+  display: inline-flex;
+  justify-content: center;
+  min-height: 36px;
+  min-width: 36px;
+}
+
+.mobilePageStatus {
+  color: #344054;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+}
+
+.mobilePageStatus strong {
+  font-weight: 500;
+}
+
+.textButton {
+  align-items: center;
+  display: inline-flex;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+}
+
+.pageList {
+  align-items: center;
+  display: flex;
+  gap: 2px;
+  list-style: none;
+}
+
+.pageNumber {
+  align-items: center;
+  border-radius: 8px;
+  display: inline-flex;
+  font-size: 14px;
+  font-weight: 500;
+  height: 40px;
+  justify-content: center;
+  min-width: 40px;
+  padding: 0 10px;
+}
+
+.pageNumberActive {
+  background-color: #f9f5ff;
+  color: #7f56d9;
+}
+
+.ellipsis {
+  pointer-events: none;
+}
+
+.paginationIcon {
+  height: 20px;
+  width: 20px;
+}

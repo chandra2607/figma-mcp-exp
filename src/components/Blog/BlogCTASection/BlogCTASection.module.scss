@@ -1,0 +1,246 @@
+@use '@/_styles/variables' as *;
+
+.section {
+  background-color: #fff;
+  padding: 0 0 64px;
+
+  @media (width >= $breakpoint-laptop) {
+    padding-bottom: 0;
+  }
+}
+
+.container {
+  padding-left: 0;
+  padding-right: 0;
+
+  @media (width >= $breakpoint-laptop) {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 64px;
+
+  @media (width >= $breakpoint-laptop) {
+    align-items: center;
+    flex-direction: row;
+    gap: 64px;
+    min-height: 560px;
+  }
+}
+
+.copy {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  padding: 64px 15px 0;
+
+  @media (width >= $breakpoint-laptop) {
+    flex: 1 1 0;
+    gap: 40px;
+    padding: 0 0 0 15px;
+  }
+}
+
+.copyText {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  @media (width >= $breakpoint-laptop) {
+    gap: 24px;
+  }
+}
+
+.title {
+  color: #101828;
+  font-size: 30px;
+  font-weight: 600;
+  line-height: 38px;
+
+  @media (width >= $breakpoint-laptop) {
+    font-size: 48px;
+    letter-spacing: -0.96px;
+    line-height: 60px;
+    max-width: 480px;
+  }
+}
+
+.description {
+  color: #667085;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 28px;
+
+  @media (width >= $breakpoint-laptop) {
+    font-size: 20px;
+    line-height: 30px;
+  }
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+}
+
+.storeLink {
+  display: inline-flex;
+  text-decoration: none;
+}
+
+.storeBadge {
+  display: block;
+  height: 44px;
+  width: auto;
+}
+
+.visual {
+  background-color: #f2f4f7;
+  min-height: 360px;
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+
+  @media (width >= $breakpoint-laptop) {
+    flex: 1 1 0;
+    min-height: 560px;
+  }
+}
+
+.notifications {
+  display: none;
+
+  @media (width >= $breakpoint-laptop) {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    left: -48px;
+    position: absolute;
+    top: 204px;
+    width: 320px;
+    z-index: 2;
+  }
+}
+
+.notificationCard {
+  backdrop-filter: blur(16px);
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid #fff;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.notificationFull {
+  opacity: 1;
+}
+
+.notificationMedium {
+  opacity: 0.75;
+}
+
+.notificationSoft {
+  opacity: 0.5;
+}
+
+.notificationContent {
+  align-items: center;
+  display: flex;
+  gap: 12px;
+}
+
+.notificationAvatar {
+  border-radius: 999px;
+  flex: 0 0 auto;
+  height: 40px;
+  width: 40px;
+}
+
+.notificationTextBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.notificationText,
+.notificationSupporting {
+  color: #344054;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+}
+
+.notificationAccent {
+  color: #6941c6;
+  font-weight: 500;
+}
+
+.notificationSupporting {
+  color: #667085;
+}
+
+.phoneStage {
+  align-items: flex-start;
+  display: flex;
+  justify-content: center;
+  padding-top: 24px;
+
+  @media (width >= $breakpoint-laptop) {
+    justify-content: flex-end;
+    padding-right: 48px;
+    padding-top: 64px;
+  }
+}
+
+.phone {
+  background: linear-gradient(180deg, #1d1d1f 0%, #414141 100%);
+  border-radius: 44px;
+  box-shadow: 24px 24px 48px rgba(16, 24, 40, 0.2), 12px 12px 24px rgba(16, 24, 40, 0.08);
+  height: 579px;
+  padding: 14px 14px 26px;
+  position: relative;
+  width: 284px;
+
+  @media (width >= $breakpoint-laptop) {
+    border-radius: 48px;
+    height: 640px;
+    width: 314px;
+  }
+}
+
+.phoneNotch {
+  background-color: #101010;
+  border-radius: 0 0 18px 18px;
+  height: 26px;
+  left: 50%;
+  position: absolute;
+  top: 10px;
+  transform: translateX(-50%);
+  width: 110px;
+  z-index: 2;
+}
+
+.phoneScreen {
+  border-radius: 34px;
+  height: 100%;
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+}
+
+.phoneScreenImage {
+  object-fit: cover;
+}
+
+.phoneHomeIndicator {
+  background-color: #000;
+  border-radius: 999px;
+  bottom: 10px;
+  height: 4px;
+  left: 50%;
+  position: absolute;
+  transform: translateX(-50%);
+  width: 100px;
+}

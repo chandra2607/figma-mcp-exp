@@ -1,5 +1,4 @@
 import Link from 'next/link';
-import Image from 'next/image';
 import BrandLogo from '@/components/Common/BrandLogo/BrandLogo';
 import { ChevronDownIcon, MenuIcon } from '@/components/Common/icons/UIIcons';
 import { navigationLinks } from '@/lib/constants';
@@ -24,16 +23,14 @@ export default function Header() {
           </nav>
         </div>
 
-        <button type="button" className={styles.profileButton} aria-label="Open profile menu">
-          <Image
-            src="/images/common/nav-avatar.png"
-            alt=""
-            aria-hidden="true"
-            width={40}
-            height={40}
-            className={styles.profileAvatar}
-          />
-        </button>
+        <div className={styles.actions}>
+          <Link href="#" className={styles.loginLink}>
+            Log in
+          </Link>
+          <Link href="#" className={styles.signupLink}>
+            Sign up
+          </Link>
+        </div>
 
         <button type="button" className={styles.menuButton} aria-label="Open menu">
           <MenuIcon className={styles.menuIcon} />

@@ -18,3 +18,9 @@
   height: auto;
   flex: 0 0 auto;
 }
+
+.darkMode {
+  .type {
+    filter: brightness(0) invert(1);
+  }
+}

@@ -1,0 +1,158 @@
+@use '@/_styles/variables' as *;
+
+.card {
+  width: 100%;
+}
+
+.link {
+  color: inherit;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  text-decoration: none;
+  width: 100%;
+}
+
+.imageWrapper {
+  aspect-ratio: 343 / 200;
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+}
+
+.image {
+  object-fit: cover;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.headingBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.meta {
+  color: #6941c6;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+}
+
+.titleRow {
+  align-items: flex-start;
+  display: flex;
+  gap: 16px;
+}
+
+.title {
+  color: #101828;
+  flex: 1 1 auto;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 30px;
+}
+
+.arrow {
+  color: #101828;
+  flex: 0 0 auto;
+  height: 24px;
+  margin-top: 2px;
+  width: 24px;
+}
+
+.excerpt {
+  color: #667085;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+}
+
+.categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.compact {
+  .imageWrapper {
+    aspect-ratio: 343 / 200;
+  }
+}
+
+@media (width >= $breakpoint-laptop) {
+  .featured {
+    .imageWrapper {
+      aspect-ratio: 592 / 228;
+    }
+
+    .title {
+      font-size: 24px;
+      line-height: 32px;
+    }
+
+    .arrow {
+      margin-top: 4px;
+    }
+  }
+
+  .compact {
+    .link {
+      align-items: flex-start;
+      flex-direction: row;
+      gap: 24px;
+    }
+
+    .imageWrapper {
+      aspect-ratio: 320 / 200;
+      flex: 0 0 320px;
+      width: 320px;
+    }
+
+    .content {
+      flex: 1 1 auto;
+      min-width: 0;
+      padding-top: 2px;
+    }
+
+    .titleRow {
+      gap: 8px;
+    }
+
+    .title {
+      font-size: 18px;
+      line-height: 28px;
+    }
+
+    .arrow {
+      display: none;
+    }
+
+    .excerpt {
+      display: -webkit-box;
+      line-clamp: 2;
+      overflow: hidden;
+      -webkit-box-orient: vertical;
+      -webkit-line-clamp: 2;
+    }
+  }
+
+  .grid {
+    .imageWrapper {
+      aspect-ratio: 384 / 240;
+    }
+
+    .title {
+      font-size: 24px;
+      line-height: 32px;
+    }
+
+    .arrow {
+      margin-top: 4px;
+    }
+  }
+}
