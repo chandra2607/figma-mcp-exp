@@ -1,0 +1,206 @@
+@use '@/_styles/variables' as *;
+
+.section {
+  background-color: #fff;
+  border-top: 1px solid #eaecf0;
+  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+}
+
+.inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 28px;
+  padding: 40px 20px;
+  width: 100%;
+  max-width: 820px;
+  margin: 0 auto;
+
+  @media (width >= $breakpoint-laptop) {
+    gap: 30px;
+    padding: 44px 32px;
+    max-width: 1120px;
+  }
+}
+
+.headerBlock {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  text-align: center;
+}
+
+.heading {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 28px;
+  color: #7f56d9;
+
+  @media (width >= $breakpoint-laptop) {
+    font-size: 30px;
+    line-height: 35px;
+  }
+}
+
+.subtext {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 24px;
+  color: #717182;
+  max-width: 587px;
+}
+
+/* ---- Cards Container ---- */
+.cardsContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 100%;
+  max-width: 333px;
+
+  @media (width >= $breakpoint-laptop) {
+    flex-direction: row;
+    max-width: 784px;
+    gap: 0;
+    align-items: stretch;
+  }
+}
+
+/* ---- Individual Card ---- */
+.card {
+  position: relative;
+  background-color: #fff;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  border-radius: 12.75px;
+  padding: 28px 20.8px 20px;
+  box-shadow:
+    0 10px 15px -3px rgba(0, 0, 0, 0.1),
+    0 4px 6px -4px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+
+  @media (width >= $breakpoint-laptop) {
+    flex: 1;
+    padding: 28px 20.8px 20px;
+    border-radius: 12.75px;
+  }
+}
+
+.cardFeatured {
+  border-color: rgba(3, 2, 19, 0.5);
+  box-shadow:
+    0 0 0 0 rgba(3, 2, 19, 0.2),
+    0 10px 15px 0 rgba(0, 0, 0, 0.1),
+    0 4px 6px 0 rgba(0, 0, 0, 0.1);
+  margin-top: 12px;
+
+  @media (width >= $breakpoint-laptop) {
+    margin-top: 0;
+  }
+}
+
+/* ---- Popular Badge ---- */
+.popularBadge {
+  position: absolute;
+  top: -13px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #7f56d9;
+  color: #fff;
+  font-size: 11.7px;
+  font-weight: 500;
+  line-height: 17.5px;
+  padding: 3px 14px;
+  border-radius: 9999px;
+  white-space: nowrap;
+}
+
+/* ---- Card Header ---- */
+.cardHeader {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  text-align: center;
+}
+
+.planName {
+  font-size: 18.9px;
+  font-weight: 700;
+  line-height: 28px;
+  color: #0a0a0a;
+}
+
+.priceRow {
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+  justify-content: center;
+}
+
+.price {
+  font-size: 27.7px;
+  font-weight: 700;
+  line-height: 35px;
+  color: #0a0a0a;
+}
+
+.perMonth {
+  font-size: 13.8px;
+  font-weight: 400;
+  color: #717182;
+}
+
+/* ---- Feature List ---- */
+.featureList {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10.5px;
+  flex: 1;
+}
+
+.featureItem {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  font-weight: 400;
+  color: #0a0a0a;
+  line-height: 21px;
+}
+
+/* ---- CTA Buttons ---- */
+.ctaButton {
+  display: block;
+  width: 100%;
+  padding: 8px 16px;
+  border-radius: 6.75px;
+  font-size: 11.3px;
+  font-weight: 500;
+  line-height: 17.5px;
+  cursor: pointer;
+  text-align: center;
+  border: none;
+}
+
+.ctaOutline {
+  background-color: #fff;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  color: #0a0a0a;
+
+  &:hover {
+    background-color: #f9fafb;
+  }
+}
+
+.ctaPrimary {
+  background-color: #7f56d9;
+  color: #fff;
+
+  &:hover {
+    background-color: #6941c6;
+  }
+}

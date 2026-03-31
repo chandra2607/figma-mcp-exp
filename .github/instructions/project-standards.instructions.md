@@ -1,3 +1,6 @@
+---
+applyTo: "**"
+---
 # Next.js Project — Coding Standards, Rules & Patterns
 
 **Framework:** Next.js 16 (App Router)
@@ -108,7 +111,7 @@ export default nextConfig;
 
 ---
 
-## Project Structure
+## Project Structure Example
 
 ```
 my-nextjs-app/
@@ -733,7 +736,7 @@ Then reference in SCSS via CSS variables:
 
 ### 15. Image Usage
 
-Always use `next/image` — never raw `<img>` tags for content images (only use `<img>` for decorative SVG icons).
+Always use `next/image` — never raw `<img>` tags for content images (only use `<img>` for decorative SVG icons). All the images must be provided with explicit `width` and `height` or use `fill` layout with a positioned parent to prevent cumulative layout shift (CLS).
 
 **v16 image default changes:**
 

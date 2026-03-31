@@ -1,0 +1,82 @@
+@use '@/_styles/variables' as *;
+
+.section {
+  background-color: #f9fafb;
+  padding: 64px 0;
+
+  @media (width >= $breakpoint-laptop) {
+    padding: 96px 0;
+  }
+}
+
+.container {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  text-align: center;
+
+  @media (width >= $breakpoint-laptop) {
+    padding: 0 32px;
+  }
+}
+
+.logo {
+  align-items: center;
+  display: inline-flex;
+  gap: 10px;
+  height: 40px;
+}
+
+.logoMark {
+  height: 40px;
+}
+
+.logoType {
+  height: 23px;
+}
+
+.quote {
+  color: #101828;
+  font-size: 30px;
+  font-weight: 500;
+  line-height: 38px;
+
+  @media (width >= $breakpoint-laptop) {
+    font-size: 48px;
+    letter-spacing: -0.96px;
+    line-height: 60px;
+    max-width: 1216px;
+  }
+}
+
+.person {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.avatar {
+  border-radius: 999px;
+}
+
+.personText {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.name {
+  color: #101828;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 28px;
+}
+
+.role {
+  color: #667085;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+}

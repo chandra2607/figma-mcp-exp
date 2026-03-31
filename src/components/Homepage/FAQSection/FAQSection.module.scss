@@ -1,0 +1,221 @@
+@use '@/_styles/variables' as *;
+
+.section {
+  background-color: #fff;
+  padding: 64px 0;
+
+  @media (width >= $breakpoint-laptop) {
+    padding: 96px 0;
+  }
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+
+  @media (width >= $breakpoint-laptop) {
+    align-items: center;
+    gap: 64px;
+    padding: 0 32px;
+  }
+}
+
+.headingBlock {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  text-align: center;
+
+  @media (width >= $breakpoint-laptop) {
+    gap: 20px;
+    max-width: 768px;
+  }
+}
+
+.title {
+  color: #101828;
+  font-size: 30px;
+  font-weight: 600;
+  line-height: 38px;
+
+  @media (width >= $breakpoint-laptop) {
+    font-size: 36px;
+    letter-spacing: -0.72px;
+    line-height: 44px;
+  }
+}
+
+.description {
+  color: #667085;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 28px;
+
+  @media (width >= $breakpoint-laptop) {
+    font-size: 20px;
+    line-height: 30px;
+  }
+}
+
+.faqList {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  width: 100%;
+
+  @media (width >= $breakpoint-laptop) {
+    max-width: 768px;
+  }
+}
+
+.item {
+  border-top: 1px solid #eaecf0;
+  padding: 24px 0;
+}
+
+.item:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+
+.trigger {
+  align-items: flex-start;
+  background: transparent;
+  border: 0;
+  color: inherit;
+  cursor: pointer;
+  display: flex;
+  gap: 8px;
+  justify-content: space-between;
+  text-align: left;
+  width: 100%;
+
+  @media (width >= $breakpoint-laptop) {
+    gap: 24px;
+  }
+}
+
+.triggerText {
+  color: #101828;
+  flex: 1 1 auto;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 28px;
+}
+
+.triggerIcon {
+  color: #7f56d9;
+  flex: 0 0 auto;
+  height: 24px;
+  width: 24px;
+}
+
+.panel {
+  display: none;
+  padding-top: 8px;
+}
+
+.panelOpen {
+  display: block;
+}
+
+.answer {
+  color: #667085;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  max-width: 720px;
+}
+
+.contactCard {
+  align-items: center;
+  background-color: #f9fafb;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 32px 20px;
+  text-align: center;
+  width: 100%;
+
+  @media (width >= $breakpoint-laptop) {
+    gap: 32px;
+    max-width: 1216px;
+    padding: 32px;
+  }
+}
+
+.avatarGroup {
+  height: 56px;
+  position: relative;
+  width: 120px;
+}
+
+.supportAvatar {
+  border: 1.5px solid #fff;
+  border-radius: 999px;
+  position: absolute;
+}
+
+.supportAvatarLeft {
+  left: 0;
+  top: 8px;
+}
+
+.supportAvatarRight {
+  left: 72px;
+  top: 8px;
+}
+
+.supportAvatarCenter {
+  left: 32px;
+  top: 0;
+}
+
+.contactCopy {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+  @media (width >= $breakpoint-laptop) {
+    max-width: 768px;
+  }
+}
+
+.contactTitle {
+  color: #101828;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 30px;
+}
+
+.contactDescription {
+  color: #667085;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+
+  @media (width >= $breakpoint-laptop) {
+    font-size: 18px;
+    line-height: 28px;
+  }
+}
+
+.contactButton {
+  align-items: center;
+  background-color: #7f56d9;
+  border: 1px solid #7f56d9;
+  border-radius: 8px;
+  box-shadow: 0 1px 2px rgba(16, 24, 40, 0.05);
+  color: #fff;
+  display: inline-flex;
+  font-size: 16px;
+  font-weight: 600;
+  justify-content: center;
+  line-height: 24px;
+  min-height: 44px;
+  padding: 10px 18px;
+  text-decoration: none;
+}

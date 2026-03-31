@@ -1,0 +1,68 @@
+@use '@/_styles/variables' as *;
+
+.section {
+  background-color: #fff;
+  padding: 0 0 64px;
+
+  @media (width >= $breakpoint-laptop) {
+    padding: 96px 0;
+  }
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+
+  @media (width >= $breakpoint-laptop) {
+    gap: 32px;
+    padding: 0 32px;
+  }
+}
+
+.heading {
+  color: #667085;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  text-align: center;
+}
+
+.logoList {
+  display: grid;
+  gap: 16px 32px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  list-style: none;
+
+  @media (width >= $breakpoint-laptop) {
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+  }
+}
+
+.logoItem {
+  display: flex;
+  justify-content: center;
+}
+
+.logoWrap {
+  align-items: center;
+  display: inline-flex;
+  gap: 10px;
+  width: var(--logo-width);
+
+  @media (width >= $breakpoint-laptop) {
+    width: var(--logo-width-desktop);
+  }
+}
+
+.logoMark {
+  flex: 0 0 auto;
+  max-height: 34px;
+}
+
+.logoType {
+  flex: 1 1 auto;
+  max-height: 34px;
+}

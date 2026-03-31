@@ -1,12 +1,20 @@
 import '@/_styles/globals.scss';
 import type { Metadata } from 'next';
+import { Inter } from 'next/font/google';
+import Header from '@/components/Common/Header/Header';
+
+const inter = Inter({
+  subsets: ['latin'],
+  variable: '--font-inter',
+  display: 'swap',
+});
 
 export const metadata: Metadata = {
   title: {
-    default: 'My App',
-    template: '%s | My App',
+    default: 'Untitled UI',
+    template: '%s | Untitled UI',
   },
-  description: 'A Next.js 16 application built with App Router.',
+  description: 'A modern product built with Untitled UI.',
 };
 
 export default function RootLayout({
@@ -15,9 +23,10 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en">
+    <html lang="en" className={inter.variable}>
       <body>
-        <main>{children}</main>
+        <Header />
+        {children}
       </body>
     </html>
   );

@@ -1,0 +1,104 @@
+@use '@/_styles/variables' as *;
+
+.header {
+  background-color: #fff;
+  border-bottom: 1px solid #f2f4f7;
+  position: sticky;
+  top: 0;
+  z-index: 20;
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 72px;
+  gap: 16px;
+
+  @media (width >= $breakpoint-laptop) {
+    min-height: 80px;
+    gap: 32px;
+  }
+}
+
+.content {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+  flex: 0 0 auto;
+}
+
+.navigation,
+.profileButton {
+  display: none;
+
+  @media (width >= $breakpoint-laptop) {
+    display: flex;
+  }
+}
+
+.navigation {
+  align-items: center;
+  gap: 32px;
+}
+
+.navLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #667085;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+  text-decoration: none;
+}
+
+.chevron {
+  width: 20px;
+  height: 20px;
+}
+
+.profileButton {
+  align-items: center;
+  background: transparent;
+  border: 0;
+  border-radius: 999px;
+  flex: 0 0 auto;
+  justify-content: center;
+  margin-left: auto;
+  padding: 0;
+}
+
+.profileAvatar {
+  border-radius: 999px;
+  display: block;
+  width: 40px;
+  height: 40px;
+}
+
+.menuButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: 0;
+  border-radius: 8px;
+  color: #344054;
+  padding: 8px;
+  margin-left: auto;
+
+  @media (width >= $breakpoint-laptop) {
+    display: none;
+  }
+}
+
+.menuIcon {
+  width: 24px;
+  height: 24px;
+}

@@ -1,0 +1,240 @@
+@use '@/_styles/variables' as *;
+
+.section {
+  background-color: #fff;
+  padding: 64px 0;
+
+  @media (width >= $breakpoint-laptop) {
+    padding: 96px 0;
+  }
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+
+  @media (width >= $breakpoint-laptop) {
+    gap: 64px;
+  }
+}
+
+/* ─── Heading block ─── */
+.headingBlock {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  text-align: center;
+
+  @media (width >= $breakpoint-laptop) {
+    gap: 20px;
+    max-width: 768px;
+    margin: 0 auto;
+    width: 100%;
+  }
+}
+
+.headingGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+}
+
+.eyebrow {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  color: #6941c6;
+
+  @media (width >= $breakpoint-laptop) {
+    font-size: 16px;
+    line-height: 24px;
+  }
+}
+
+.heading {
+  font-size: 30px;
+  font-weight: 600;
+  line-height: 38px;
+  color: #101828;
+
+  @media (width >= $breakpoint-laptop) {
+    font-size: 36px;
+    line-height: 44px;
+    letter-spacing: -0.72px;
+  }
+}
+
+.description {
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 28px;
+  color: #667085;
+
+  @media (width >= $breakpoint-laptop) {
+    font-size: 20px;
+    line-height: 30px;
+  }
+}
+
+/* ─── CTA Buttons ─── */
+/* Mobile: column-reverse so "Open positions" (rendered second in DOM) appears first visually */
+/* Desktop: row — "About us" (first in DOM) appears on the left */
+.actions {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 12px;
+  width: 100%;
+
+  @media (width >= $breakpoint-laptop) {
+    flex-direction: row;
+    justify-content: center;
+    width: auto;
+  }
+}
+
+.btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+  padding: 12px 20px;
+  text-decoration: none;
+  box-shadow: 0 1px 2px rgba(16, 24, 40, 0.05);
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.btnSecondary {
+  background-color: #fff;
+  border: 1px solid #d0d5dd;
+  color: #344054;
+
+  &:hover {
+    background-color: #f9fafb;
+  }
+}
+
+.btnPrimary {
+  background-color: #7f56d9;
+  border: 1px solid #7f56d9;
+  color: #fff;
+
+  &:hover {
+    background-color: #6941c6;
+    border-color: #6941c6;
+  }
+}
+
+/* ─── Team Grid ─── */
+.grid {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+
+  @media (width >= $breakpoint-laptop) {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 32px;
+  }
+}
+
+/* ─── Team Card ─── */
+.card {
+  background-color: #f9fafb;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.avatarWrapper {
+  width: 80px;
+  height: 80px;
+  border-radius: 40px;
+  overflow: hidden;
+  flex-shrink: 0;
+  position: relative;
+}
+
+.avatar {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 40px;
+  display: block;
+}
+
+.cardBody {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: center;
+  width: 100%;
+}
+
+.nameGroup {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+  width: 100%;
+  text-align: center;
+}
+
+.name {
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 28px;
+  color: #101828;
+}
+
+.role {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  color: #6941c6;
+}
+
+.bio {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  color: #667085;
+  text-align: center;
+  width: 100%;
+}
+
+/* ─── Social icons ─── */
+.socialLinks {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  width: 100%;
+}
+
+.socialLink {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #667085;
+  width: 20px;
+  height: 20px;
+  transition: color 0.2s ease;
+
+  &:hover {
+    color: #344054;
+  }
+
+  svg {
+    display: block;
+  }
+}

@@ -1,0 +1,112 @@
+@use '@/_styles/variables' as *;
+
+.footer {
+  background-color: #fff;
+  padding: 48px 0;
+
+  @media (width >= $breakpoint-laptop) {
+    padding: 64px 0 48px;
+  }
+}
+
+.top {
+  display: grid;
+  gap: 32px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+
+  @media (width >= $breakpoint-laptop) {
+    gap: 32px;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    padding: 0 32px;
+  }
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.title {
+  color: #98a2b3;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+}
+
+.links {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  list-style: none;
+}
+
+.linkItem {
+  list-style: none;
+}
+
+.link {
+  align-items: center;
+  color: #667085;
+  display: inline-flex;
+  gap: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+  text-decoration: none;
+}
+
+.badge {
+  background-color: #ecfdf3;
+  border-radius: 16px;
+  color: #027a48;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 18px;
+  padding: 2px 8px;
+}
+
+.bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  margin-top: 48px;
+
+  @media (width >= $breakpoint-laptop) {
+    margin-top: 32px;
+    padding: 0 32px;
+  }
+}
+
+.divider {
+  background-color: #eaecf0;
+  height: 1px;
+  width: 100%;
+}
+
+.bottomRow {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+
+  @media (width >= $breakpoint-laptop) {
+    align-items: center;
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}
+
+.brand {
+  display: inline-flex;
+  text-decoration: none;
+}
+
+.copyright {
+  color: #98a2b3;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+}

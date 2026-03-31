@@ -1,0 +1,170 @@
+@use '@/_styles/variables' as *;
+
+.section {
+  background-color: #f9fafb;
+  padding: 64px 0;
+  overflow: hidden;
+
+  @media (width >= $breakpoint-laptop) {
+    padding: 96px 0;
+  }
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+
+  @media (width >= $breakpoint-laptop) {
+    gap: 0;
+  }
+}
+
+/* ---- Mobile content block (text + description) ---- */
+.mobileContent {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  @media (width >= $breakpoint-laptop) {
+    display: none;
+  }
+}
+
+/* ---- Desktop two-column layout ---- */
+.desktopLayout {
+  display: none;
+
+  @media (width >= $breakpoint-laptop) {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 96px;
+    width: 100%;
+  }
+}
+
+.imageWrapper {
+  display: none;
+
+  @media (width >= $breakpoint-laptop) {
+    display: block;
+    flex: 1;
+    position: relative;
+    height: 560px;
+    min-width: 0;
+  }
+}
+
+.image {
+  object-fit: cover;
+}
+
+.desktopContent {
+  display: none;
+
+  @media (width >= $breakpoint-laptop) {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 64px;
+    min-width: 0;
+  }
+}
+
+.headingBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* ---- Mobile metrics (stacked) ---- */
+.mobileMetrics {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+
+  @media (width >= $breakpoint-laptop) {
+    display: none;
+  }
+}
+
+.mobileMetricItem {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* ---- Desktop metrics grid ---- */
+.metricsGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px 32px;
+}
+
+/* ---- Shared text styles ---- */
+.eyebrow {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  color: #6941c6;
+
+  @media (width >= $breakpoint-laptop) {
+    font-size: 16px;
+    line-height: 24px;
+  }
+}
+
+.heading {
+  font-size: 30px;
+  font-weight: 600;
+  line-height: 38px;
+  color: #101828;
+
+  @media (width >= $breakpoint-laptop) {
+    font-size: 48px;
+    line-height: 60px;
+    letter-spacing: -0.96px;
+  }
+}
+
+.description {
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 28px;
+  color: #667085;
+}
+
+.metricValue {
+  display: block;
+  font-size: 48px;
+  font-weight: 600;
+  line-height: 60px;
+  letter-spacing: -0.96px;
+  color: #7f56d9;
+
+  @media (width >= $breakpoint-laptop) {
+    font-size: 60px;
+    line-height: 72px;
+    letter-spacing: -1.2px;
+  }
+}
+
+.metricLabel {
+  display: block;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 28px;
+  color: #101828;
+}
+
+/* ---- Mobile image block (bottom) ---- */
+.mobileImageWrapper {
+  position: relative;
+  width: 100%;
+  height: 240px;
+
+  @media (width >= $breakpoint-laptop) {
+    display: none;
+  }
+}
